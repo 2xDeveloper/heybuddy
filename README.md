@@ -1,5 +1,7 @@
 # HeyBuddy
 
+[![tests](https://github.com/2xDeveloper/heybuddy/actions/workflows/tests.yml/badge.svg)](https://github.com/2xDeveloper/heybuddy/actions/workflows/tests.yml)
+
 A talking character for the car dashboard. Say "Hey buddy", ask anything, and it answers out loud while its face moves on a round screen. It is on sale at [myheybuddy.com](https://myheybuddy.com).
 
 ![The Dino, Ninja and Santa versions of HeyBuddy lit up on a car dashboard](docs/characters.jpg)
